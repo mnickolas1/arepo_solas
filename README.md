@@ -12,7 +12,7 @@ hydrodynamics and gravity solver of public AREPO are unchanged. It is aimed at h
 star-by-star simulations of clusters and giant molecular clouds at one end, isolated galaxies with
 stellar-population star particles at the other.
 
-Details of the physical models implemented can be found in this [high level description](https://github.com/solas-sims/arepo_solas/wiki/Code) and in [these technical details](https://github.com/solas-sims/arepo_solas/wiki/Parameters).
+Details of the physical models implemented can be found in this [high level description](https://github.com/mnickolas1/arepo_solas/wiki/Code) and in [these technical details](https://github.com/mnickolas1/arepo_solas/wiki/Parameters).
 
 What it adds
 ============
@@ -55,22 +55,13 @@ and the CLOUDY metal cooling tables shipped with GRACKLE (`GrackleDataFile`). `A
 `AGORA/param.txt` are a complete worked example: an isolated Milky Way-mass disc with winds,
 supernovae, all four radiation channels, a long radiation timestep and measured domain weights.
 
-Related repositories
-====================
-
-- [grackle](https://github.com/mnickolas1/grackle) — the modified chemistry and cooling library this
-  code links against.
-- [stellar_feedback_support](https://github.com/mnickolas1/stellar_feedback_support) — builds the
-  stellar feedback tables read through `StarTablesFile`, and the band-averaged opacities compiled
-  into the radiative transfer module.
-
 How to contribute
 =================
 
-1. Fork from or create a `new branch` at the [official repository](https://github.com/solas-sims/arepo_solas).
+1. Fork from or create a `new branch` at the [official repository](https://github.com/mnickolas1/arepo_solas).
 2. Make your changes in a new, appropriately named branch (e.g. `starformation` or `bh_feedback`).
     * All git commit messages should loosely follow the [standard format outlined here](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
-    * Ensure your new code is commented enough so that others can understand what it's doing. If possible, update the [wiki](https://github.com/solas-sims/arepo_solas/wiki) as well.
+    * Ensure your new code is commented enough so that others can understand what it's doing. If possible, update the [wiki](https://github.com/mnickolas1/arepo_solas/wiki) as well.
 3. Issue a [pull request](https://help.github.com/en/articles/about-pull-requests) to the official repository.
 
 ### IMPORTANT
