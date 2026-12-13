@@ -7,10 +7,7 @@ On top of the public release it adds a stellar evolution and feedback model in w
 supernovae and radiation are all drawn from one set of stellar evolutionary tracks, an on-the-fly
 ray-tracing radiative transfer module that runs on the Delaunay connectivity of the Voronoi mesh,
 non-equilibrium chemistry and cooling through a modified GRACKLE, feedback-aware timestep limiters,
-and a domain decomposition that balances the extra work channels. The mesh construction,
-hydrodynamics and gravity solver of public AREPO are unchanged. It is aimed at high resolution:
-star-by-star simulations of clusters and giant molecular clouds at one end, isolated galaxies with
-stellar-population star particles at the other.
+and a domain decomposition that balances the extra work channels. 
 
 Details of the physical models implemented can be found in this [high level description](https://github.com/mnickolas1/arepo_solas/wiki/Code) and in [these technical details](https://github.com/mnickolas1/arepo_solas/wiki/Parameters).
 
