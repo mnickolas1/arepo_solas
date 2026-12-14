@@ -11,7 +11,7 @@ and a domain decomposition that balances the extra work channels.
 
 Details of the physical models implemented can be found on the [wiki](https://github.com/mnickolas1/arepo_solas/wiki).
 
-What it adds
+Additions 
 ============
 
 | Component | Main flags | Source |
